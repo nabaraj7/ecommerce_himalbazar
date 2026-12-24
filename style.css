@@ -242,6 +242,33 @@ main {
   flex-wrap: wrap;
 }
 
+.trust-strip {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 14px;
+  background: var(--surface);
+  padding: 16px 20px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 32px;
+}
+
+.trust-item {
+  display: flex;
+  flex-direction: column;
+  padding-left: 12px;
+  border-left: 3px solid var(--green);
+}
+
+.trust-item strong {
+  font-size: 0.95rem;
+}
+
+.trust-item span {
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+
 .btn-primary {
   background: var(--yellow);
   color: var(--text);
