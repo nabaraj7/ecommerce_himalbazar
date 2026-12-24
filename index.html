@@ -7,13 +7,38 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <header>
-      <a class="logo" href="index.html">Himal Bazaar</a>
-      <nav>
-        <a href="index.html">Home</a>
-        <a href="shop.html">Shop</a>
-        <a href="cart.html">Cart</a>
-      </nav>
+    <div class="top-bar">
+      <span
+        >Free delivery inside Janakpur & Kathmandu Valley on orders over Rs.
+        1,500!</span
+      >
+      <div class="top-links">
+        <a href="#">Track Order</a>
+        <a href="#">Sell on Himal Bazaar</a>
+        <a href="#">Help Center</a>
+      </div>
+    </div>
+
+    <header class="main-header">
+      <div class="header-container">
+        <a class="logo" href="index.html">Himal<span>Bazaar</span></a>
+
+        <form class="search-bar" action="shop.html">
+          <input
+            type="text"
+            placeholder="Search for Ilam tea, wild honey, dhaka topi..."
+          />
+          <button type="submit">Search</button>
+        </form>
+
+        <nav class="nav-actions">
+          <a href="shop.html" class="nav-item">Shop</a>
+          <a href="#" class="nav-item">Account</a>
+          <a href="cart.html" class="nav-item cart-link">
+            Cart <span class="badge">2</span>
+          </a>
+        </nav>
+      </div>
     </header>
 
     <main>
