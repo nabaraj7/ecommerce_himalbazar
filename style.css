@@ -402,16 +402,144 @@ main {
   font-size: 0.9rem;
 }
 
-.row {
+.cart-layout {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 20px;
+  align-items: start;
+}
+
+.cart-card {
   display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
+  gap: 16px;
+  background: var(--surface);
+  padding: 16px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 14px;
   align-items: center;
-  gap: 8px;
-  background: white;
-  padding: 14px;
-  margin-bottom: 10px;
-  border-radius: 10px;
+}
+
+.cart-card img {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.cart-info {
+  flex: 1;
+}
+
+.stock-status {
+  color: var(--green);
+  font-size: 0.82rem;
+  margin: 4px 0 10px;
+}
+
+.qty-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.qty-box {
+  display: inline-flex;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+}
+
+.qty-box span,
+.qty-box strong {
+  padding: 4px 10px;
+  font-size: 0.88rem;
+}
+
+.qty-box span {
+  background: #f3f5f4;
+  cursor: pointer;
+}
+
+.remove-link {
+  color: #c0392b;
+  font-size: 0.85rem;
+  text-decoration: none;
+}
+
+.cart-price {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: var(--accent);
+}
+
+.order-summary {
+  background: var(--surface);
+  padding: 20px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+  position: sticky;
+  top: 86px;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  margin: 12px 0;
+  font-size: 0.92rem;
+}
+
+.free-tag {
+  color: var(--green);
+  font-weight: bold;
+}
+
+.promo-box {
+  display: flex;
+  gap: 6px;
+  margin: 14px 0;
+}
+
+.promo-box input {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+}
+
+.promo-box button {
+  background: var(--green);
+  color: #fff;
+  border: none;
+  padding: 0 14px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.summary-total {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.2rem;
+  font-weight: bold;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+  margin-bottom: 16px;
+}
+
+.btn-checkout {
+  width: 100%;
+  text-align: center;
+  background: var(--accent);
+  font-weight: bold;
+  padding: 12px;
+}
+
+.continue-link {
+  display: block;
+  text-align: center;
+  margin-top: 12px;
+  font-size: 0.88rem;
+  color: var(--green);
+  text-decoration: none;
 }
 
 .breadcrumbs {

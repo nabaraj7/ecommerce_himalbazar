@@ -42,15 +42,69 @@
     </header>
 
     <main>
-      <h1>Your cart</h1>
-      <div class="row">
-        <span>Ilam Tea</span><span>1</span><span>Rs. 350</span>
+      <div class="breadcrumbs">
+        <a href="index.html">Home</a> / <span>Shopping Cart</span>
       </div>
-      <div class="row">
-        <span>Wild Honey</span><span>1</span><span>Rs. 600</span>
+      <h1 style="margin-bottom: 18px">Shopping Cart (2 Items)</h1>
+
+      <div class="cart-layout">
+        <div class="cart-items">
+          <div class="cart-card">
+            <img
+              src="https://commons.wikimedia.org/wiki/Special:FilePath/Cup_of_black_tea.JPG?width=500"
+              alt="Ilam Tea"
+            />
+            <div class="cart-info">
+              <h3>Ilam Orthodox Black Tea (250g)</h3>
+              <p class="stock-status">In Stock • Free Delivery</p>
+              <div class="qty-row">
+                <div class="qty-box">
+                  <span>-</span><strong>1</strong><span>+</span>
+                </div>
+                <a href="#" class="remove-link">Remove</a>
+              </div>
+            </div>
+            <div class="cart-price">Rs. 350</div>
+          </div>
+
+          <div class="cart-card">
+            <img
+              src="https://commons.wikimedia.org/wiki/Special:FilePath/Honey_comb.jpg?width=500"
+              alt="Wild Honey"
+            />
+            <div class="cart-info">
+              <h3>Himalayan Wild Forest Honey</h3>
+              <p class="stock-status">In Stock • Free Delivery</p>
+              <div class="qty-row">
+                <div class="qty-box">
+                  <span>-</span><strong>1</strong><span>+</span>
+                </div>
+                <a href="#" class="remove-link">Remove</a>
+              </div>
+            </div>
+            <div class="cart-price">Rs. 600</div>
+          </div>
+        </div>
+
+        <aside class="order-summary">
+          <h3>Order Summary</h3>
+          <div class="summary-row">
+            <span>Subtotal (2 items)</span><span>Rs. 950</span>
+          </div>
+          <div class="summary-row">
+            <span>Delivery Fee</span><span class="free-tag">FREE</span>
+          </div>
+          <div class="promo-box">
+            <input type="text" placeholder="Enter voucher code" />
+            <button type="button">Apply</button>
+          </div>
+          <div class="summary-total">
+            <span>Total</span><span>Rs. 950</span>
+          </div>
+          <a href="#" class="button btn-checkout">Proceed to Checkout</a>
+          <a href="shop.html" class="continue-link">&larr; Continue Shopping</a>
+        </aside>
       </div>
-      <h2>Total: Rs. 950</h2>
-      <a class="button" href="shop.html">Back to shop</a>
     </main>
 
     <footer>
