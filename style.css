@@ -741,3 +741,24 @@ main {
     height: 160px;
   }
 }
+
+/* Product, checkout and order pages */
+.title-link { color: inherit; text-decoration: none; }
+.panel { background: var(--surface); padding: 20px; border-radius: var(--radius); box-shadow: var(--shadow-sm); margin-bottom: 14px; }
+.center { max-width: 560px; margin: 0 auto; text-align: center; }
+.center p { margin: 12px 0; }
+.tick { font-size: 3rem; color: var(--green); }
+.product { display: none; grid-template-columns: 1fr 1fr; gap: 20px; align-items: start; }
+.product:target, main:not(:has(.product:target)) .product:first-of-type { display: grid; }
+.product img { width: 100%; max-height: 440px; object-fit: cover; border-radius: var(--radius); }
+.field { display: block; margin: 12px 0; font-size: 0.9rem; }
+.field input, .field select { display: block; width: 100%; padding: 9px; margin-top: 4px; border: 1px solid var(--border); border-radius: 4px; font: inherit; }
+.pay { display: block; padding: 10px; margin-top: 8px; border: 1px solid var(--border); border-radius: var(--radius); }
+.pay:has(input:checked) { border-color: var(--green); background: #edf5f1; }
+.pay-note { display: none; margin-top: 10px; color: var(--muted); font-size: 0.85rem; }
+.panel:has(input:not([value="cod"]):checked) .pay-note { display: block; }
+.steps { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; list-style: none; margin-bottom: 20px; }
+.steps li { padding: 6px 14px; border-radius: 20px; background: var(--border); font-size: 0.85rem; }
+.steps li.on { background: var(--green); color: #fff; }
+.steps.column { flex-direction: column; margin: 20px 0; }
+@media (max-width: 860px) { .product { grid-template-columns: 1fr; } }

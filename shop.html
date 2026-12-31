@@ -13,7 +13,7 @@
         1,500!</span
       >
       <div class="top-links">
-        <a href="#">Track Order</a>
+        <a href="track.html">Track Order</a>
         <a href="#">Sell on Himal Bazaar</a>
         <a href="#">Help Center</a>
       </div>
@@ -42,58 +42,181 @@
     </header>
 
     <main>
-      <h1>Shop</h1>
-      <div class="grid">
-        <div class="card">
-          <img
-            src="https://commons.wikimedia.org/wiki/Special:FilePath/Cup_of_black_tea.JPG?width=500"
-            alt="Ilam Tea"
-          />
-          <h3>Ilam Tea</h3>
-          <p>Rs. 350</p>
-        </div>
-        <div class="card">
-          <img
-            src="https://commons.wikimedia.org/wiki/Special:FilePath/Honey_comb.jpg?width=500"
-            alt="Wild Honey"
-          />
-          <h3>Wild Honey</h3>
-          <p>Rs. 600</p>
-        </div>
-        <div class="card">
-          <img
-            src="https://commons.wikimedia.org/wiki/Special:FilePath/Dhaka_topi_nepal%27s.jpg?width=500"
-            alt="Dhaka Topi"
-          />
-          <h3>Dhaka Topi</h3>
-          <p>Rs. 450</p>
-        </div>
-        <div class="card">
-          <img
-            src="https://commons.wikimedia.org/wiki/Special:FilePath/HandKnittedWhiteLaceSock.jpg?width=500"
-            alt="Woollen Socks"
-          />
-          <h3>Woollen Socks</h3>
-          <p>Rs. 250</p>
-        </div>
-        <div class="card">
-          <img
-            src="https://commons.wikimedia.org/wiki/Special:FilePath/Roasted_coffee_beans.jpg?width=500"
-            alt="Coffee Beans"
-          />
-          <h3>Coffee Beans</h3>
-          <p>Rs. 800</p>
-        </div>
-        <div class="card">
-          <img
-            src="https://commons.wikimedia.org/wiki/Special:FilePath/Knitted_%26_Felted_Tote_Bag.JPG?width=500"
-            alt="Handmade Bag"
-          />
-          <h3>Handmade Bag</h3>
-          <p>Rs. 1200</p>
-        </div>
+      <div class="breadcrumbs">
+        <a href="index.html">Home</a> / <span>All Products</span>
+      </div>
+
+      <div class="shop-layout">
+        <aside class="filters-panel">
+          <h3>Filter By</h3>
+          <div class="filter-group">
+            <h4>Category</h4>
+            <label><input type="checkbox" checked /> Tea & Coffee</label>
+            <label><input type="checkbox" checked /> Honey & Pantry</label>
+            <label><input type="checkbox" checked /> Apparel & Topi</label>
+            <label><input type="checkbox" checked /> Handmade Bags</label>
+          </div>
+          <div class="filter-group">
+            <h4>Price Range (Rs.)</h4>
+            <div class="price-inputs">
+              <input type="number" placeholder="Min" />
+              <span>-</span>
+              <input type="number" placeholder="Max" />
+            </div>
+          </div>
+          <div class="filter-group">
+            <h4>Rating</h4>
+            <label
+              ><input type="radio" name="rating" />
+              &#9733;&#9733;&#9733;&#9733;&#9733; & up</label
+            >
+            <label
+              ><input type="radio" name="rating" />
+              &#9733;&#9733;&#9733;&#9733;&#9734; & up</label
+            >
+          </div>
+          <button class="button btn-card">Apply Filters</button>
+        </aside>
+
+        <section class="shop-content">
+          <div class="shop-toolbar">
+            <span>Showing <strong>6</strong> products</span>
+            <select>
+              <option>Sort by: Popularity</option>
+              <option>Price: Low to High</option>
+              <option>Price: High to Low</option>
+              <option>Newest Arrivals</option>
+            </select>
+          </div>
+
+          <div class="grid">
+            <article class="card">
+              <span class="discount-badge">-22%</span>
+              <div class="card-img-wrap">
+                <img
+                  src="https://commons.wikimedia.org/wiki/Special:FilePath/Cup_of_black_tea.JPG?width=500"
+                  alt="Ilam Tea"
+                />
+              </div>
+              <div class="card-body">
+                <h3><a class="title-link" href="product.html#tea">Ilam Orthodox Black Tea (250g)</a></h3>
+                <div class="rating">
+                  &#9733;&#9733;&#9733;&#9733;&#9733; <span>(128)</span>
+                </div>
+                <div class="price-row">
+                  <span class="price">Rs. 350</span
+                  ><span class="old-price">Rs. 450</span>
+                </div>
+                <a href="cart.html" class="button btn-card">Add to Cart</a>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-img-wrap">
+                <img
+                  src="https://commons.wikimedia.org/wiki/Special:FilePath/Honey_comb.jpg?width=500"
+                  alt="Wild Honey"
+                />
+              </div>
+              <div class="card-body">
+                <h3><a class="title-link" href="product.html#honey">Himalayan Wild Forest Honey</a></h3>
+                <div class="rating">
+                  &#9733;&#9733;&#9733;&#9733;&#9734; <span>(84)</span>
+                </div>
+                <div class="price-row"><span class="price">Rs. 600</span></div>
+                <a href="cart.html" class="button btn-card">Add to Cart</a>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-img-wrap">
+                <img
+                  src="https://commons.wikimedia.org/wiki/Special:FilePath/Dhaka_topi_nepal%27s.jpg?width=500"
+                  alt="Dhaka Topi"
+                />
+              </div>
+              <div class="card-body">
+                <h3><a class="title-link" href="product.html#topi">Traditional Palpali Dhaka Topi</a></h3>
+                <div class="rating">
+                  &#9733;&#9733;&#9733;&#9733;&#9733; <span>(210)</span>
+                </div>
+                <div class="price-row"><span class="price">Rs. 450</span></div>
+                <a href="cart.html" class="button btn-card">Add to Cart</a>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-img-wrap">
+                <img
+                  src="https://commons.wikimedia.org/wiki/Special:FilePath/HandKnittedWhiteLaceSock.jpg?width=500"
+                  alt="Woollen Socks"
+                />
+              </div>
+              <div class="card-body">
+                <h3><a class="title-link" href="product.html#socks">Hand-Knitted Woollen Socks</a></h3>
+                <div class="rating">
+                  &#9733;&#9733;&#9733;&#9733;&#9734; <span>(45)</span>
+                </div>
+                <div class="price-row"><span class="price">Rs. 250</span></div>
+                <a href="cart.html" class="button btn-card">Add to Cart</a>
+              </div>
+            </article>
+
+            <article class="card">
+              <span class="discount-badge">-10%</span>
+              <div class="card-img-wrap">
+                <img
+                  src="https://commons.wikimedia.org/wiki/Special:FilePath/Roasted_coffee_beans.jpg?width=500"
+                  alt="Coffee Beans"
+                />
+              </div>
+              <div class="card-body">
+                <h3><a class="title-link" href="product.html#coffee">Roasted Himalayan Coffee Beans</a></h3>
+                <div class="rating">
+                  &#9733;&#9733;&#9733;&#9733;&#9733; <span>(92)</span>
+                </div>
+                <div class="price-row">
+                  <span class="price">Rs. 800</span
+                  ><span class="old-price">Rs. 890</span>
+                </div>
+                <a href="cart.html" class="button btn-card">Add to Cart</a>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-img-wrap">
+                <img
+                  src="https://commons.wikimedia.org/wiki/Special:FilePath/Knitted_%26_Felted_Tote_Bag.JPG?width=500"
+                  alt="Handmade Bag"
+                />
+              </div>
+              <div class="card-body">
+                <h3><a class="title-link" href="product.html#bag">Felted Handmade Tote Bag</a></h3>
+                <div class="rating">
+                  &#9733;&#9733;&#9733;&#9733;&#9734; <span>(63)</span>
+                </div>
+                <div class="price-row">
+                  <span class="price">Rs. 1,200</span>
+                </div>
+                <a href="cart.html" class="button btn-card">Add to Cart</a>
+              </div>
+            </article>
+          </div>
+        </section>
       </div>
     </main>
+
+    <section class="newsletter">
+      <h2>Get Exclusive Hill Deals in Your Inbox</h2>
+      <p>
+        Subscribe for flash sales, seasonal harvests, and Rs. 200 off your first
+        order.
+      </p>
+      <form class="newsletter-form">
+        <input type="email" placeholder="Enter your email address" />
+        <button type="submit">Subscribe</button>
+      </form>
+    </section>
 
     <footer class="site-footer">
       <div class="footer-grid">

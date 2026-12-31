@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Checkout | Himal Bazaar</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="top-bar">
+      <span
+        >Free delivery inside Janakpur & Kathmandu Valley on orders over Rs.
+        1,500!</span
+      >
+      <div class="top-links">
+        <a href="track.html">Track Order</a>
+        <a href="#">Sell on Himal Bazaar</a>
+        <a href="#">Help Center</a>
+      </div>
+    </div>
+
+    <header class="main-header">
+      <div class="header-container">
+        <a class="logo" href="index.html">Himal<span>Bazaar</span></a>
+
+        <form class="search-bar" action="shop.html">
+          <input
+            type="text"
+            placeholder="Search for Ilam tea, wild honey, dhaka topi..."
+          />
+          <button type="submit">Search</button>
+        </form>
+
+        <nav class="nav-actions">
+          <a href="shop.html" class="nav-item">Shop</a>
+          <a href="#" class="nav-item">Account</a>
+          <a href="cart.html" class="nav-item cart-link">
+            Cart <span class="badge">2</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+<ol class="steps"><li class="on">Cart</li><li class="on">Details & Payment</li><li>Order Placed</li></ol>
+<form class="cart-layout" action="confirmation.html">
+<div>
+  <div class="panel"><h3>Delivery Address</h3>
+  <label class="field">Full name<input required autocomplete="name"></label>
+  <label class="field">Mobile number<input type="tel" required pattern="9[0-9]{9}" title="10-digit number starting with 9"></label>
+  <label class="field">Email (optional)<input type="email"></label>
+  <label class="field">City<select required><option value="">Choose city</option><option>Janakpur</option><option>Kathmandu</option><option>Lalitpur</option><option>Bhaktapur</option></select></label>
+  <label class="field">Area, street and landmark<input required></label>
+  </div>
+  <div class="panel"><h3>Payment Method</h3><label class="pay"><input type="radio" name="pay" value="cod" required checked> Cash on Delivery</label><label class="pay"><input type="radio" name="pay" value="esewa" > eSewa</label><label class="pay"><input type="radio" name="pay" value="khalti" > Khalti</label><label class="pay"><input type="radio" name="pay" value="card" > Visa / Mastercard</label>
+  <p class="pay-note">This is a demo: no money is taken. A live store would now send you to the payment provider.</p></div>
+</div>
+<aside class="order-summary"><h3>Order Summary</h3>
+  <div class="summary-row"><span>Ilam Tea × 1</span><span>Rs. 350</span></div>
+  <div class="summary-row"><span>Wild Honey × 1</span><span>Rs. 600</span></div>
+  <div class="summary-row"><span>Delivery Fee</span><span>Rs. 100</span></div>
+  <div class="summary-total"><span>Total</span><span>Rs. 1,050</span></div>
+  <button class="button btn-checkout">Place Order</button>
+  <a class="continue-link" href="cart.html">&larr; Back to cart</a>
+</aside>
+</form>
+</main>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div>
+          <h4>Customer Care</h4>
+          <a href="#">Help Center</a>
+          <a href="#">How to Buy</a>
+          <a href="#">Returns & Refunds</a>
+          <a href="#">Contact Us</a>
+        </div>
+        <div>
+          <h4>Himal Bazaar</h4>
+          <a href="#">About Us</a>
+          <a href="#">Sell With Us</a>
+          <a href="#">Terms & Conditions</a>
+          <a href="#">Privacy Policy</a>
+        </div>
+        <div>
+          <h4>Payment Methods</h4>
+          <p>Cash on Delivery</p>
+          <p>eSewa • Khalti • Fonepay</p>
+          <p>Visa / Mastercard</p>
+        </div>
+        <div>
+          <h4>Verified By</h4>
+          <p>Janakpur & Kathmandu Hub</p>
+          <p>100% Authentic Local Crafts</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Himal Bazaar. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>
