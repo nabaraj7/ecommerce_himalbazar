@@ -1,11 +1,11 @@
 :root {
-  --green: #1f5c4a;
-  --green-dark: #154234;
-  --yellow: #f5a623;
-  --accent: #f85606;
+  --green: #10a164;
+  --green-dark: #157c4a;
+  --yellow: #fffb00a2;
+  --accent: #ffc800;
   --background: #f5f5f5;
   --surface: #ffffff;
-  --text: #1d2b26;
+  --text: #000000;
   --muted: #66756f;
   --border: #e5e8e6;
   --radius: 8px;
